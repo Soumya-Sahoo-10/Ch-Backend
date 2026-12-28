@@ -1,11 +1,11 @@
-import dotenv from "dotenv";
-import mongoose from "mongoose";
-import { DB_NAME } from "./constants.js";
+// require('dotenv').config({path: './env'})
+import dotenv from "dotenv"
 import connectDB from "./db/index.js";
-
+import {app} from './app.js'
 dotenv.config({
     path: './.env'
-});
+})
+
 
 
 connectDB()
@@ -17,6 +17,17 @@ connectDB()
 .catch((err) => {
     console.log("MONGO db connection failed !!! ", err);
 })
+
+
+
+
+
+
+
+
+
+
+/*
 
 
 
